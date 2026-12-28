@@ -1,10 +1,15 @@
+
 # Sound-Seeking Spider
+
 
 A hexapod robot that hears a sound, works out which direction it came from, turns to face it, and walks toward it. Built on a DE10-Nano (Cyclone V SoC) as the final project for EECE 2160 (Embedded Design) at Northeastern University, Fall 2026.
 
-[TODO: demo video link or GIF here]
 
-[TODO: photo of the robot showing the front and back microphones]
+https://github.com/user-attachments/assets/94b5744c-5e50-4347-9644-4b5d34301c4f
+
+
+<img width="400" alt="IMG_3962" src="https://github.com/user-attachments/assets/0c5fae08-ae17-49f6-b1e4-2d1480a8931c" />
+
 
 ## How it works
 
